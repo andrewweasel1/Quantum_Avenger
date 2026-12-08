@@ -1,0 +1,37 @@
+{
+ "state_ref": "6d53019",
+ "start_after": "2026-11-16",
+ "end": "2026-12-07",
+ "sessions": 14,
+ "capital": 100000.0,
+ "cost_bps": 10.0,
+ "shadow_net_return": -0.008326026983525397,
+ "shadow_gross_return": -0.007671392440441871,
+ "shadow_cost": 0.0006546345430835212,
+ "shadow_vol_annual": 0.05466578425267949,
+ "shadow_max_drawdown": -0.012171223044540037,
+ "stale_selected_return": -0.01087200211801424,
+ "account_return": -0.0130091,
+ "account_vol_annual": 0.05113763150017502,
+ "spy_return": -0.025420636529495222,
+ "rebalances": [
+  {
+   "date": "2026-11-23",
+   "book_gross": 0.6162,
+   "n_long": 293,
+   "n_short": 293
+  },
+  {
+   "date": "2026-11-30",
+   "book_gross": 0.5477,
+   "n_long": 293,
+   "n_short": 293
+  },
+  {
+   "date": "2026-12-07",
+   "book_gross": 0.5922,
+   "n_long": 297,
+   "n_short": 297
+  }
+ ]
+}

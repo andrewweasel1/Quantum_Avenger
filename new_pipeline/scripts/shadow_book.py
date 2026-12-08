@@ -207,7 +207,7 @@ def plot_shadow(rows: list[dict], path: Path, title: str) -> None:
     top.plot(x, account, color="#dc2626", lw=2.2, marker="o", ms=3,
              label="Account: actual (last run's book held, never re-run)")
     top.plot(x, spy, color="#6b7280", lw=1.4, ls="--",
-             label="SPY (market context; the book is market-neutral)")
+             label="SPY (context; the book is dollar-neutral, NOT beta-neutral)")
     top.axhline(0, color="black", lw=0.6)
     top.set_ylabel("cumulative return, % of capital")
     top.set_title(title, fontsize=11)
